@@ -1,0 +1,44 @@
+#define PIN_RELAY_1     14
+#define PIN_RELAY_2     27
+#define PIN_RELAY_3     26
+#define PIN_RELAY_4     25
+#define PIN_RELAY_5     19
+#define PIN_RELAY_6     18
+
+
+
+#define PIN_TOUCH_1     13
+#define PIN_TOUCH_2     12
+#define PIN_TOUCH_3     33
+#define PIN_TOUCH_4     32
+#define PIN_TOUCH_5     35
+#define PIN_TOUCH_6     34
+
+
+
+
+#define PIN_ZMPT        39 
+#define PIN_ZMCT        36 
+
+
+
+
+#define PIN_DHT         23
+#define DHT_KIND        DHT11
+#define PIN_RF_TX       4
+#define PIN_UART_TX     17  
+#define PIN_UART_RX     16 
+
+
+
+
+
+#define FAN_CODE_OFF    4166210351   // was -128756945
+#define FAN_CODE_LOW    4166211491UL   // was -128755805
+#define FAN_CODE_HIGH   4166211148   // was -128757185
+#define FAN_CODE_TURBO  4166212372  // was -128754924
+
+#define RF_BIT_LENGTH     32
+#define RF_PROTOCOL        1
+#define RF_PULSE_LENGTH  250
+#define RF_REPEATS         10
